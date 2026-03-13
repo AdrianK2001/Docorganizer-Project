@@ -1,0 +1,7 @@
+{
+  "watchDirectory": "./watch",
+  "outputBaseDirectory": "./organized",
+  "moveOnProcess": true,
+  "renamePattern": "{date}_{vendor}_{type}.pdf",
+  "dateFormat": "yyyy-MM-dd"
+}

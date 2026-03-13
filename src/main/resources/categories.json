@@ -1,0 +1,7 @@
+[
+  { "name": "El", "patterns": ["el\\b","ellevio","ström","kraftbolag"] },
+  { "name": "Hyra", "patterns": ["hyra","bostad","förvaltare","fastighets"] },
+  { "name": "Abonnemang", "patterns": ["abonnemang","telia","tele2","comhem","spotify","netflix"] },
+  { "name": "Kvitto", "patterns": ["kvitto","receipt","köp","invoice"] },
+  { "name": "Avtal", "patterns": ["avtal","contract","överenskommelse"] }
+]
